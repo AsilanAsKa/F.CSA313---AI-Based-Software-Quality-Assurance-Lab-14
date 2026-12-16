@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/asilan/Documents/2026-2027A-F.CSA3113/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/asilan/Documents/2026-2027A-F.CSA3113/lab14-ai-qa
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 21 items
+
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [  4%]
+test_check_staff.py::test_u2_same_id_different_person_is_found PASSED    [  9%]
+test_check_staff.py::test_uniqueness_accepts_clean_rows PASSED           [ 14%]
+test_check_staff.py::test_completeness_finds_missing_email PASSED        [ 19%]
+test_check_staff.py::test_completeness_finds_placeholder_value PASSED    [ 23%]
+test_check_staff.py::test_completeness_accepts_complete_row PASSED       [ 28%]
+test_check_staff.py::test_validity_finds_invalid_email PASSED            [ 33%]
+test_check_staff.py::test_validity_finds_invalid_hire_date PASSED        [ 38%]
+test_check_staff.py::test_validity_finds_invalid_phone_and_room PASSED   [ 42%]
+test_check_staff.py::test_validity_accepts_valid_values PASSED           [ 47%]
+test_check_staff.py::test_consistency_finds_latin_name PASSED            [ 52%]
+test_check_staff.py::test_consistency_finds_unknown_education PASSED     [ 57%]
+test_check_staff.py::test_consistency_accepts_clean_row PASSED           [ 61%]
+test_check_staff.py::test_accuracy_finds_unknown_unit_id PASSED          [ 66%]
+test_check_staff.py::test_accuracy_finds_unit_name_mismatch PASSED       [ 71%]
+test_check_staff.py::test_accuracy_accepts_matching_reference PASSED     [ 76%]
+test_check_staff.py::test_timeliness_finds_old_record PASSED             [ 80%]
+test_check_staff.py::test_timeliness_accepts_two_year_boundary PASSED    [ 85%]
+test_check_staff.py::test_timeliness_accepts_recent_record PASSED        [ 90%]
+test_check_staff.py::test_k_anonymity_finds_singleton_group PASSED       [ 95%]
+test_check_staff.py::test_k_anonymity_does_not_flag_repeated_group PASSED [100%]
+
+============================== 21 passed in 0.05s ==============================
