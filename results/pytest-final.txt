@@ -1,0 +1,41 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/asilan/Documents/2026-2027A-F.CSA3113/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/asilan/Documents/2026-2027A-F.CSA3113/lab14-ai-qa
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 31 items
+
+tests_ai/test_validators.py::test_valid_email PASSED                     [  3%]
+tests_ai/test_validators.py::test_email_without_at_is_invalid PASSED     [  6%]
+tests_ai/test_validators.py::test_email_with_multiple_at_is_invalid PASSED [  9%]
+tests_ai/test_validators.py::test_email_without_dot_after_at_is_invalid PASSED [ 12%]
+tests_ai/test_validators.py::test_email_with_empty_local_part_is_invalid PASSED [ 16%]
+tests_ai/test_validators.py::test_test_com_domain_is_rejected PASSED     [ 19%]
+tests_ai/test_validators.py::test_password_shorter_than_eight_is_weak PASSED [ 22%]
+tests_ai/test_validators.py::test_password_eight_or_more_without_digit_is_medium PASSED [ 25%]
+tests_ai/test_validators.py::test_password_eight_or_more_without_letter_is_medium PASSED [ 29%]
+tests_ai/test_validators.py::test_password_with_letter_and_digit_is_strong PASSED [ 32%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 35%]
+test_check_staff.py::test_u2_same_id_different_person_is_found PASSED    [ 38%]
+test_check_staff.py::test_uniqueness_accepts_clean_rows PASSED           [ 41%]
+test_check_staff.py::test_completeness_finds_missing_email PASSED        [ 45%]
+test_check_staff.py::test_completeness_finds_placeholder_value PASSED    [ 48%]
+test_check_staff.py::test_completeness_accepts_complete_row PASSED       [ 51%]
+test_check_staff.py::test_validity_finds_invalid_email PASSED            [ 54%]
+test_check_staff.py::test_validity_finds_invalid_hire_date PASSED        [ 58%]
+test_check_staff.py::test_validity_finds_invalid_phone_and_room PASSED   [ 61%]
+test_check_staff.py::test_validity_accepts_valid_values PASSED           [ 64%]
+test_check_staff.py::test_consistency_finds_latin_name PASSED            [ 67%]
+test_check_staff.py::test_consistency_finds_unknown_education PASSED     [ 70%]
+test_check_staff.py::test_consistency_accepts_clean_row PASSED           [ 74%]
+test_check_staff.py::test_accuracy_finds_unknown_unit_id PASSED          [ 77%]
+test_check_staff.py::test_accuracy_finds_unit_name_mismatch PASSED       [ 80%]
+test_check_staff.py::test_accuracy_accepts_matching_reference PASSED     [ 83%]
+test_check_staff.py::test_timeliness_finds_old_record PASSED             [ 87%]
+test_check_staff.py::test_timeliness_accepts_two_year_boundary PASSED    [ 90%]
+test_check_staff.py::test_timeliness_accepts_recent_record PASSED        [ 93%]
+test_check_staff.py::test_k_anonymity_finds_singleton_group PASSED       [ 96%]
+test_check_staff.py::test_k_anonymity_does_not_flag_repeated_group PASSED [100%]
+
+============================== 31 passed in 0.08s ==============================

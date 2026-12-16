@@ -11,4 +11,4 @@ starter.zip
 .DS_Store
 .idea/
 .vscode/
-# package-lock.json-ыг БҮҮ нэм — npm ci түүнгүйгээр ажиллахгүй
+# package-lock.json-ыг Git-д commit хийнэ — npm ci-д шаардлагатай
