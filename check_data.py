@@ -53,6 +53,12 @@ def check_data(filename):
                     f"Мөр {line_number}: нас бүхэл тоо биш."
                 )
 
+    # Өгөгдлийн мөрийн тоо яг 20 байх ёстой
+    if row_count != 20:
+        errors.append(
+            f"Мөрийн тоо буруу: 20 байх ёстой, харин {row_count} байна."
+        )
+
     print(f"Нийт өгөгдлийн мөр: {row_count}")
     print(f"Илэрсэн алдааны тоо: {len(errors)}")
 

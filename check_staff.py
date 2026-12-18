@@ -64,14 +64,24 @@ def check_completeness(rows):
         "hire_date", "updated_at"
     ]
 
+    optional = ["ext_phone", "room"]
+
     placeholders = {"", "-", "0", "мэдээлэл байхгүй"}
 
     for n, r in rows:
+        # C1: Заавал бөглөх талбарууд
         for field in required:
-            value = r[field].strip()
+            value = (r.get(field) or "").strip()
 
-            if value.lower() in placeholders:
+            if value.casefold() in placeholders:
                 found.append((n, f"C1 {field} утгагүй"))
+
+        # C2: Заавал биш талбарын хоосон болон орлуулагч утга
+        for field in optional:
+            value = (r.get(field) or "").strip()
+
+            if value.casefold() in placeholders:
+                found.append((n, f"C2 {field} утгагүй"))
 
     return found
 

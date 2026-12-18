@@ -13,13 +13,20 @@
 
 == Completeness ==
   Мөр 29: C1 email утгагүй
+  Мөр 53: C2 room утгагүй
   Мөр 56: C1 email утгагүй
   Мөр 66: C1 email утгагүй
   Мөр 69: C1 email утгагүй
+  Мөр 85: C2 ext_phone утгагүй
+  Мөр 94: C2 ext_phone утгагүй
+  Мөр 95: C2 room утгагүй
   Мөр 105: C1 email утгагүй
   Мөр 141: C1 email утгагүй
   Мөр 143: C1 email утгагүй
   Мөр 160: C1 email утгагүй
+  Мөр 199: C2 room утгагүй
+  Мөр 233: C2 ext_phone утгагүй
+  Мөр 259: C2 room утгагүй
 
 == Validity ==
   Мөр 20: V2 email формат буруу
@@ -87,7 +94,7 @@
 ДҮГНЭЛТ (нийт 296 мөр)
 Хэмжүүр         Зөрчилтэй мөр     Оноо
 Uniqueness                 10    96.6%
-Completeness                8    97.3%
+Completeness               15    94.9%
 Validity                   17    94.3%
 Consistency                18    93.9%
 Accuracy                    5    98.3%

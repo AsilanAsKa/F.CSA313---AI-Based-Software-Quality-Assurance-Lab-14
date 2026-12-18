@@ -72,6 +72,36 @@ def test_completeness_accepts_complete_row():
     assert check_completeness(rows_of(row())) == []
 
 
+def test_completeness_finds_optional_field_placeholders():
+    placeholders = ["-", "0", "мэдээлэл байхгүй", "   "]
+
+    for field in ("ext_phone", "room"):
+        for value in placeholders:
+            found = check_completeness(rows_of(row(**{field: value})))
+
+            assert any(
+                n == 2 and "C2" in reason and field in reason
+                for n, reason in found
+            ), f"{field} талбарын {value!r} утгыг илрүүлсэнгүй"
+
+
+def test_completeness_finds_empty_optional_fields():
+    found = check_completeness(
+        rows_of(row(ext_phone="", room=""))
+    )
+
+    assert any(
+        n == 2 and "C2" in reason and "ext_phone" in reason
+        for n, reason in found
+    )
+
+    assert any(
+        n == 2 and "C2" in reason and "room" in reason
+        for n, reason in found
+    )
+
+
+
 # ------------------------- Validity -------------------------
 
 def test_validity_finds_invalid_email():
